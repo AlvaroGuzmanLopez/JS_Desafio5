@@ -1,0 +1,93 @@
+* {
+    margin:0;
+    padding:0;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.area_work {
+    width: 40%;
+    height: auto;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: lightgrey;
+}
+
+.nav_bar {
+    border-bottom: 2px solid gray;
+    padding-bottom: 10px;
+}
+
+h4 {
+    padding-top: 20px;
+    font-weight: normal;
+}
+
+.counter_tasks {   
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.follow {
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    
+}
+
+.follow1 {
+    display: grid;
+    grid-template-columns: 30px 350px 30px 20px;
+    gap: 10px;
+    font-weight: bold;
+    padding-left: 150px;
+}
+
+ul {
+    font-weight: 100;
+    list-style: none;
+}
+
+.item {
+    padding-top: 10px;
+}
+
+.new_task input{
+    width: 650px;
+    height: 30px;
+    font-size: 15px;
+    
+    
+}
+
+.new_task button {
+    width: 80px;
+    height: 36px;
+    background-color: darkgreen;
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+}
+
+.ajuste {
+    padding-top: 17px;
+}
+
+i.fa-x {
+    cursor: pointer;
+    color: darkred;
+   
+}
+
+.ajuste button {
+    background-color: transparent;
+    border: none;
+}
